@@ -25,7 +25,11 @@ seeds/              bootstrap scripts, dotfiles, package lists
 guides/             lore-woven practical documentation
 world/              setting, lore, factions — the conceptual "place"
 unexusi/            connection spec for the Unexusi identity layer
+atlas/              experimental communication atlas and NO seed
 ```
+
+Explore the discovery-stage [communication atlas](atlas/README.md), a
+source-linked seed rather than a universal translator.
 
 ## How to Fork This Template
 

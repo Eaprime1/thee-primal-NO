@@ -1,0 +1,32 @@
+[
+  {
+    "id": "modality:visual-spatial",
+    "name": "Visual-spatial",
+    "classification": "modality",
+    "modalities": ["visual-spatial"],
+    "representation": "Visible forms, positions and movements",
+    "sources": ["sign-compendium"],
+    "limitations": "Includes systems with different structures and meanings.",
+    "status": "seed; details and permissions unreviewed"
+  },
+  {
+    "id": "modality:tactile",
+    "name": "Tactile",
+    "classification": "modality",
+    "modalities": ["tactile"],
+    "representation": "Perception through touch",
+    "sources": ["liblouis"],
+    "limitations": "Braille is one example, not the whole modality.",
+    "status": "seed; details and permissions unreviewed"
+  },
+  {
+    "id": "modality:acoustic",
+    "name": "Acoustic",
+    "classification": "modality",
+    "modalities": ["acoustic"],
+    "representation": "Sound over time",
+    "sources": ["phoible", "ceti"],
+    "limitations": "Speech and nonhuman signals should not be treated as equivalent.",
+    "status": "seed; details and permissions unreviewed"
+  }
+]
