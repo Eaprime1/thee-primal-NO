@@ -1,0 +1,22 @@
+[
+  {
+    "id": "script:braille",
+    "name": "Braille",
+    "classification": "tactile writing system",
+    "modalities": ["tactile"],
+    "representation": "Spatial arrangements of raised dots",
+    "sources": ["liblouis"],
+    "limitations": "Braille codes and contractions vary by language and context.",
+    "status": "seed; details and permissions unreviewed"
+  },
+  {
+    "id": "script:signwriting",
+    "name": "Sutton SignWriting",
+    "classification": "writing system",
+    "modalities": ["visual-spatial", "written"],
+    "representation": "Written symbols for features of signed languages",
+    "sources": ["signwriting"],
+    "limitations": "A writing system, not a signed language itself.",
+    "status": "seed; details and permissions unreviewed"
+  }
+]

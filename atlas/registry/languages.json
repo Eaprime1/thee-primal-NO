@@ -1,0 +1,32 @@
+[
+  {
+    "id": "language:english",
+    "name": "English",
+    "classification": "natural language",
+    "modalities": ["spoken", "written"],
+    "representation": "Words in speech or writing",
+    "sources": ["glottolog", "cldr"],
+    "limitations": "Varieties and contexts are not catalogued here.",
+    "status": "seed; details and permissions unreviewed"
+  },
+  {
+    "id": "language:spanish",
+    "name": "Spanish",
+    "classification": "natural language",
+    "modalities": ["spoken", "written"],
+    "representation": "Words in speech or writing; also conveyed by Silbo Gomero",
+    "sources": ["glottolog", "cldr", "silbo"],
+    "limitations": "Whistled Spanish is not a separate word-for-word translation.",
+    "status": "seed; details and permissions unreviewed"
+  },
+  {
+    "id": "language:asl",
+    "name": "American Sign Language",
+    "classification": "natural signed language",
+    "modalities": ["visual-spatial"],
+    "representation": "Signs using movement, location and non-manual features",
+    "sources": ["glottolog", "sign-compendium"],
+    "limitations": "Not an encoding of English; no signs or translations are provided.",
+    "status": "seed; details and permissions unreviewed"
+  }
+]

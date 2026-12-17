@@ -1,0 +1,22 @@
+[
+  {
+    "id": "encoding:international-morse",
+    "name": "International Morse code",
+    "classification": "character encoding",
+    "modalities": ["acoustic", "visual", "tactile"],
+    "representation": "Short and long signals with timed gaps",
+    "sources": ["morse"],
+    "limitations": "Encodes characters, not the intended meaning of a message.",
+    "status": "seed; details and permissions unreviewed"
+  },
+  {
+    "id": "encoding:utf-8",
+    "name": "UTF-8",
+    "classification": "character encoding",
+    "modalities": ["digital"],
+    "representation": "Variable-length sequences of bytes encoding Unicode",
+    "sources": ["unicode"],
+    "limitations": "Bytes encode text, not its intended meaning.",
+    "status": "seed; details and permissions unreviewed"
+  }
+]

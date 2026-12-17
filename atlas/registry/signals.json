@@ -1,0 +1,12 @@
+[
+  {
+    "id": "signal:sperm-whale-vocalization",
+    "name": "Sperm whale vocalizations",
+    "classification": "nonhuman acoustic communication",
+    "modalities": ["acoustic"],
+    "representation": "Patterns of clicks",
+    "sources": ["ceti"],
+    "limitations": "Meaning and language-like properties remain research questions.",
+    "status": "seed; details and permissions unreviewed"
+  }
+]
